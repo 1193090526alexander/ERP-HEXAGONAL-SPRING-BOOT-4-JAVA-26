@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\helme\\Documents\\proyectos\\erp-lite\\docs\\flujo-dominio.archify.md",
+    "sha256": "84b43a04153c917acf51179c707e68ee0e7a8d5379a7eff42f01b8b0d7ce32c2",
+    "bytes": 9455
+  },
+  "artifact": {
+    "path": "C:\\Users\\helme\\Documents\\proyectos\\erp-lite\\docs\\flujo-dominio.html",
+    "sha256": "563a10612beb1af0d881232a7b7081e1f8a7f205053eb4c8ab797598de103deb",
+    "bytes": 1987737
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\helme\\Documents\\proyectos\\erp-lite\\docs\\flujo-dominio.finalize.json",
+    "summaryReceipt": "C:\\Users\\helme\\Documents\\proyectos\\erp-lite\\docs\\flujo-dominio.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 6005,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

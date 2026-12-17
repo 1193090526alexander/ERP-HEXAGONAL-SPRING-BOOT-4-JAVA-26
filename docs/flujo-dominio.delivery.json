@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "3969d9b9-bb26-4524-94e1-407531250f39",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\helme\\Documents\\proyectos\\erp-lite\\docs\\flujo-dominio.archify.md",
+  "output": "C:\\Users\\helme\\Documents\\proyectos\\erp-lite\\docs\\flujo-dominio.html",
+  "specification": {
+    "sha256": "84b43a04153c917acf51179c707e68ee0e7a8d5379a7eff42f01b8b0d7ce32c2",
+    "bytes": 9455
+  },
+  "artifact": {
+    "sha256": "563a10612beb1af0d881232a7b7081e1f8a7f205053eb4c8ab797598de103deb",
+    "bytes": 1987737
+  },
+  "explainer": {
+    "preparedSha256": "670a1dea9a96c965b9ee8bdb90122bb8be5cd32b96b150610ff0f8f27b32f675",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "tienda-juguetes",
+        "inline": true,
+        "sha256": "0a261f276afb90d30e3e58e8b0a8ae858fdacbd865aeff6fbf41a6a71596530b",
+        "bytes": 1576
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "piezas-dominio",
+        "inline": true,
+        "sha256": "6ecdb40d2d037240a9e99f6a31f909f961a7bb0a73c230a15c39f020a86e3663",
+        "bytes": 2127
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "crear-orden",
+        "inline": true,
+        "sha256": "34796a12db78a5714b91939bfed63022c5302fd8f69c4ae1dd044e540e206010",
+        "bytes": 2405
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "estados-orden",
+        "inline": true,
+        "sha256": "a63e2de54440badd282e3a59f4e5654daef58d4299c7580d9f32598c9f7f1162",
+        "bytes": 1488
+      }
+    ]
+  }
+}
